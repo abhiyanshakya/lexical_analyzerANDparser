@@ -1,0 +1,451 @@
+SLR(1) tables built: 110 states, 1 conflict(s).
+  [conflict] state 102 on 'else': shift/reduce -> shift
+Parsing 'output.txt' (182 tokens)
+
+Input ACCEPTED. Parse tree:
+
+Program
+  DeclList
+    DeclList
+      DeclList
+        Decl
+          ClassDecl
+            class  (class)
+            id  (Rectangle)
+            {  ({)
+            AccessList
+              AccessList
+                AccessList
+                  AccessSection
+                    AccessSpec
+                      public  (public)
+                    :  (:)
+                    MemberList
+                      MemberList
+                        MemberList
+                          MemberList
+                            MemberList
+                              Member
+                                VarDecl
+                                  Type
+                                    int  (int)
+                                  id  (width)
+                                  ;  (;)
+                            Member
+                              VarDecl
+                                Type
+                                  int  (int)
+                                id  (height)
+                                ;  (;)
+                          Member
+                            VarDecl
+                              Type
+                                char  (char)
+                              id  (label)
+                              ;  (;)
+                        Member
+                          FuncDecl
+                            Type
+                              int  (int)
+                            id  (area)
+                            (  (()
+                            Params
+                            )  ())
+                            Block
+                              {  ({)
+                              StmtList
+                                StmtList
+                                  StmtList
+                                    StmtList
+                                    Stmt
+                                      VarDecl
+                                        Type
+                                          int  (int)
+                                        id  (result)
+                                        ;  (;)
+                                  Stmt
+                                    Assign
+                                      id  (result)
+                                      =  (=)
+                                      Expr
+                                        AddExpr
+                                          Term
+                                            Term
+                                              Factor
+                                                id  (width)
+                                            *  (*)
+                                            Factor
+                                              id  (height)
+                                    ;  (;)
+                                Stmt
+                                  return  (return)
+                                  Expr
+                                    AddExpr
+                                      Term
+                                        Factor
+                                          id  (result)
+                                  ;  (;)
+                              }  (})
+                      Member
+                        FuncDecl
+                          Type
+                            int  (int)
+                          id  (compare)
+                          (  (()
+                          Params
+                            ParamList
+                              Param
+                                Type
+                                  int  (int)
+                                id  (other)
+                          )  ())
+                          Block
+                            {  ({)
+                            StmtList
+                              StmtList
+                              Stmt
+                                IfStmt
+                                  if  (if)
+                                  (  (()
+                                  Expr
+                                    Expr
+                                      AddExpr
+                                        Term
+                                          Factor
+                                            id  (width)
+                                    >  (>)
+                                    AddExpr
+                                      Term
+                                        Factor
+                                          id  (other)
+                                  )  ())
+                                  Stmt
+                                    Block
+                                      {  ({)
+                                      StmtList
+                                        StmtList
+                                        Stmt
+                                          return  (return)
+                                          Expr
+                                            AddExpr
+                                              Term
+                                                Factor
+                                                  num  (1)
+                                          ;  (;)
+                                      }  (})
+                                  else  (else)
+                                  Stmt
+                                    Block
+                                      {  ({)
+                                      StmtList
+                                        StmtList
+                                        Stmt
+                                          return  (return)
+                                          Expr
+                                            AddExpr
+                                              Term
+                                                Factor
+                                                  num  (0)
+                                          ;  (;)
+                                      }  (})
+                            }  (})
+                AccessSection
+                  AccessSpec
+                    private  (private)
+                  :  (:)
+                  MemberList
+                    Member
+                      VarDecl
+                        Type
+                          int  (int)
+                        id  (id)
+                        ;  (;)
+              AccessSection
+                AccessSpec
+                  protected  (protected)
+                :  (:)
+                MemberList
+                  Member
+                    VarDecl
+                      Type
+                        int  (int)
+                      id  (tag)
+                      ;  (;)
+            }  (})
+            ;  (;)
+      Decl
+        ClassDecl
+          class  (class)
+          id  (Shape)
+          {  ({)
+          AccessList
+            AccessSection
+              AccessSpec
+                public  (public)
+              :  (:)
+              MemberList
+                Member
+                  VarDecl
+                    Type
+                      int  (int)
+                    id  (sides)
+                    ;  (;)
+          }  (})
+          ;  (;)
+    Decl
+      FuncDecl
+        Type
+          int  (int)
+        id  (main)
+        (  (()
+        Params
+        )  ())
+        Block
+          {  ({)
+          StmtList
+            StmtList
+              StmtList
+                StmtList
+                  StmtList
+                    StmtList
+                      StmtList
+                        StmtList
+                          StmtList
+                            StmtList
+                              StmtList
+                                StmtList
+                                  StmtList
+                                    StmtList
+                                      StmtList
+                                      Stmt
+                                        VarDecl
+                                          Type
+                                            id  (Rectangle)
+                                          id  (r)
+                                          ;  (;)
+                                    Stmt
+                                      VarDecl
+                                        Type
+                                          id  (Rectangle)
+                                        id  (box)
+                                        ;  (;)
+                                  Stmt
+                                    VarDecl
+                                      Type
+                                        int  (int)
+                                      id  (total)
+                                      ;  (;)
+                                Stmt
+                                  VarDecl
+                                    Type
+                                      int  (int)
+                                    id  (i)
+                                    ;  (;)
+                              Stmt
+                                Assign
+                                  id  (r)
+                                  =  (=)
+                                  Expr
+                                    AddExpr
+                                      Term
+                                        Factor
+                                          new  (new)
+                                          id  (Rectangle)
+                                ;  (;)
+                            Stmt
+                              Assign
+                                id  (box)
+                                =  (=)
+                                Expr
+                                  AddExpr
+                                    Term
+                                      Factor
+                                        new  (new)
+                                        id  (Shape)
+                              ;  (;)
+                          Stmt
+                            Assign
+                              id  (total)
+                              =  (=)
+                              Expr
+                                AddExpr
+                                  Term
+                                    Factor
+                                      num  (0)
+                            ;  (;)
+                        Stmt
+                          Assign
+                            id  (i)
+                            =  (=)
+                            Expr
+                              AddExpr
+                                Term
+                                  Factor
+                                    num  (0)
+                          ;  (;)
+                      Stmt
+                        WhileStmt
+                          while  (while)
+                          (  (()
+                          Expr
+                            Expr
+                              AddExpr
+                                Term
+                                  Factor
+                                    id  (i)
+                            <  (<)
+                            AddExpr
+                              Term
+                                Factor
+                                  num  (10)
+                          )  ())
+                          Stmt
+                            Block
+                              {  ({)
+                              StmtList
+                                StmtList
+                                  StmtList
+                                  Stmt
+                                    Assign
+                                      id  (total)
+                                      =  (=)
+                                      Expr
+                                        AddExpr
+                                          AddExpr
+                                            Term
+                                              Factor
+                                                id  (total)
+                                          +  (+)
+                                          Term
+                                            Factor
+                                              id  (i)
+                                    ;  (;)
+                                Stmt
+                                  Assign
+                                    id  (i)
+                                    =  (=)
+                                    Expr
+                                      AddExpr
+                                        AddExpr
+                                          Term
+                                            Factor
+                                              id  (i)
+                                        +  (+)
+                                        Term
+                                          Factor
+                                            num  (1)
+                                  ;  (;)
+                              }  (})
+                    Stmt
+                      ForStmt
+                        for  (for)
+                        (  (()
+                        Assign
+                          id  (i)
+                          =  (=)
+                          Expr
+                            AddExpr
+                              Term
+                                Factor
+                                  num  (0)
+                        ;  (;)
+                        Expr
+                          Expr
+                            AddExpr
+                              Term
+                                Factor
+                                  id  (i)
+                          <  (<)
+                          AddExpr
+                            Term
+                              Factor
+                                num  (5)
+                        ;  (;)
+                        Assign
+                          id  (i)
+                          =  (=)
+                          Expr
+                            AddExpr
+                              AddExpr
+                                Term
+                                  Factor
+                                    id  (i)
+                              +  (+)
+                              Term
+                                Factor
+                                  num  (1)
+                        )  ())
+                        Stmt
+                          Block
+                            {  ({)
+                            StmtList
+                              StmtList
+                              Stmt
+                                Assign
+                                  id  (total)
+                                  =  (=)
+                                  Expr
+                                    AddExpr
+                                      AddExpr
+                                        Term
+                                          Factor
+                                            id  (total)
+                                      -  (-)
+                                      Term
+                                        Factor
+                                          num  (1)
+                                ;  (;)
+                            }  (})
+                  Stmt
+                    IfStmt
+                      if  (if)
+                      (  (()
+                      Expr
+                        Expr
+                          AddExpr
+                            Term
+                              Factor
+                                id  (total)
+                        ==  (==)
+                        AddExpr
+                          Term
+                            Factor
+                              num  (45)
+                      )  ())
+                      Stmt
+                        Block
+                          {  ({)
+                          StmtList
+                            StmtList
+                            Stmt
+                              Assign
+                                id  (total)
+                                =  (=)
+                                Expr
+                                  AddExpr
+                                    Term
+                                      Term
+                                        Factor
+                                          id  (total)
+                                      /  (/)
+                                      Factor
+                                        num  (2)
+                              ;  (;)
+                          }  (})
+                Stmt
+                  delete  (delete)
+                  id  (r)
+                  ;  (;)
+              Stmt
+                delete  (delete)
+                id  (box)
+                ;  (;)
+            Stmt
+              return  (return)
+              Expr
+                AddExpr
+                  Term
+                    Factor
+                      id  (total)
+              ;  (;)
+          }  (})

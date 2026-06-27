@@ -1,0 +1,7 @@
+SLR(1) tables built: 110 states, 1 conflict(s).
+  [conflict] state 102 on 'else': shift/reduce -> shift
+Parsing 'tokens_invalid.txt' (25 tokens)
+Syntax error at line 4, column 1: unexpected '}' (})
+Syntax error at line 4, column 2: unexpected ';' (;)
+
+Parse finished with 2 syntax error(s).
